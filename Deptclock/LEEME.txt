@@ -1,0 +1,9 @@
+DEPTH CLOCK (efecto de profundidad, Android 12)
+
+1. Android Studio > New Project > "Empty Views Activity" (Kotlin). Package: com.example.depthclock. Min SDK 26+.
+2. Reemplaza el AndroidManifest.xml por el de este zip.
+3. Copia los 2 archivos .kt a app/src/main/java/com/example/depthclock/ (borra el MainActivity que genera Studio).
+4. Crea app/src/main/res/xml/wallpaper.xml con el de este zip.
+5. Run en el telefono. En la app: elige wallpaper, elige PNG recortado, toca "Activar".
+
+El PNG del sujeto debe tener la MISMA proporcion que el wallpaper (recortalo del mismo archivo, borrando el fondo y dejando transparencia).
